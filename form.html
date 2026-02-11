@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>Student Registration</h1>
+
+  <div class="main-wrapper">
+
+    
+    <div class="card">
+      <h2>Form Section</h2>
+
+      <form id="studentForm">
+
+        <div class="field">
+          <label>Student Name</label>
+          <input type="text" id="name">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="field">
+          <label>Age</label>
+          <input type="text" id="age">
+          <span class="error" id="ageError"></span>
+        </div>
+
+        <div class="field">
+          <label>Email</label>
+          <input type="text" id="email">
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="field">
+          <label>Marks – Subject 1</label>
+          <input type="text" id="mark1">
+          <span class="error" id="mark1Error"></span>
+        </div>
+
+        <div class="field">
+          <label>Marks – Subject 2</label>
+          <input type="text" id="mark2">
+          <span class="error" id="mark2Error"></span>
+        </div>
+
+        <div class="field">
+          <label>Marks – Subject 3</label>
+          <input type="text" id="mark3">
+          <span class="error" id="mark3Error"></span>
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="password">
+          <span class="error" id="passwordError"></span>
+        </div>
+
+        <div class="field">
+          <label>Confirm Password</label>
+          <input type="password" id="confirmPassword">
+          <span class="error" id="confirmError"></span>
+        </div>
+
+        <div class="btn-wrapper">
+          <button type="submit">Submit</button>
+        </div>
+
+      </form>
+    </div>
+
+    
+    <div class="card">
+      <h2>Details Section</h2>
+
+      <p class="success" id="successMsg"></p>
+
+      <div class="details">
+        <p><strong>Name:</strong> <span id="dName"></span></p>
+        <p><strong>Age:</strong> <span id="dAge"></span></p>
+        <p><strong>Email:</strong> <span id="dEmail"></span></p>
+
+        <hr>
+
+        <p><strong>Total Marks:</strong> <span id="dTotal"></span></p>
+        <p><strong>Percentage:</strong> <span id="dPercentage"></span></p>
+
+        <hr>
+
+        <p><strong>Result:</strong> <span id="dResult"></span></p>
+        <p><strong>Grade:</strong> <span id="dGrade"></span></p>
+        <p><strong>Eligibility:</strong> <span id="dEligibility"></span></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="validation.js"></script>
+</body>
+</html>
